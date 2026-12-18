@@ -1,7 +1,7 @@
 name: Build Mania
 
 on:
-workflow_dispatch:
+  workflow_dispatch:
   push:
     paths:
       - dependencies/**
